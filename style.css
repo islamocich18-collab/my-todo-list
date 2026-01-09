@@ -1,0 +1,254 @@
+/* ===============================
+   RESET & BASE
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f172a 0%, #020617 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  color: #e5e7eb;
+  overflow-x: hidden;
+}
+
+/* ===============================
+   BACKGROUND SHAPES
+================================ */
+.shape {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(120px);
+  z-index: -1;
+}
+
+.shape-1 {
+  top: -80px;
+  left: -80px;
+  width: 300px;
+  height: 300px;
+  background: #6366f1;
+  opacity: 0.3;
+}
+
+.shape-2 {
+  bottom: -100px;
+  right: -100px;
+  width: 400px;
+  height: 400px;
+  background: #22d3ee;
+  opacity: 0.25;
+}
+
+/* ===============================
+   CONTAINER (GLASS)
+================================ */
+.container.glass {
+  background: rgba(15, 23, 42, 0.7);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-radius: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 40px;
+  width: 100%;
+  max-width: 850px;
+}
+
+/* ===============================
+   HEADINGS
+================================ */
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: 700;
+  color: #f8fafc;
+  letter-spacing: 1px;
+}
+
+/* ===============================
+   INPUT AREA
+================================ */
+.input-group {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+input,
+select {
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(30, 41, 59, 0.8);
+  color: #e5e7eb;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+}
+
+input::placeholder {
+  color: #94a3b8;
+}
+
+input:focus,
+select:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.25);
+}
+
+/* ===============================
+   BUTTONS
+================================ */
+button {
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#add-btn {
+  padding: 12px 28px;
+  background: linear-gradient(135deg, #6366f1, #22d3ee);
+  color: #020617;
+  border-radius: 14px;
+  font-weight: 700;
+}
+
+#add-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(99, 102, 241, 0.4);
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+#delete-all-btn {
+  padding: 10px 22px;
+  background: linear-gradient(135deg, #ef4444, #b91c1c);
+  color: white;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+#delete-all-btn:hover {
+  box-shadow: 0 8px 20px rgba(239, 68, 68, 0.4);
+}
+
+/* ===============================
+   TABLE
+================================ */
+.table-container {
+  overflow-x: auto;
+  background: rgba(2, 6, 23, 0.6);
+  border-radius: 18px;
+  padding: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+  padding: 16px;
+  color: #c7d2fe;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+td {
+  padding: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  vertical-align: middle;
+}
+
+tbody tr:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+/* ===============================
+   STATUS
+================================ */
+.completed-task {
+  text-decoration: line-through;
+  color: #64748b;
+}
+
+.status-badge {
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.status-pending {
+  background: rgba(251, 191, 36, 0.2);
+  color: #fbbf24;
+}
+
+.status-completed {
+  background: rgba(34, 197, 94, 0.2);
+  color: #22c55e;
+}
+
+/* ===============================
+   ACTION BUTTONS
+================================ */
+.action-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  font-size: 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 6px;
+}
+
+.check-btn {
+  background: rgba(34, 197, 94, 0.2);
+  color: #22c55e;
+}
+
+.check-btn:hover {
+  background: #22c55e;
+  color: #020617;
+}
+
+.delete-btn {
+  background: rgba(239, 68, 68, 0.2);
+  color: #ef4444;
+}
+
+.delete-btn:hover {
+  background: #ef4444;
+  color: #020617;
+}
+
+#empty-message {
+  text-align: center;
+  margin-top: 25px;
+  color: #94a3b8;
+  font-style: italic;
+  background: rgba(15, 23, 42, 0.6);
+  padding: 16px;
+  border-radius: 14px;
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My To-Do List</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+
+    <div class="container glass">
+      <h1>Tasks</h1>
+
+      <div class="input-group">
+        <input
+          type="text"
+          id="todo-input"
+          placeholder="Mau ngapain hari ini?"
+        />
+        <input type="date" id="date-input" />
+        <button id="add-btn">Add Task</button>
+      </div>
+
+      <div class="actions">
+        <select id="filter-todo">
+          <option value="all">Show: All Tasks</option>
+          <option value="completed">Show: Completed</option>
+          <option value="pending">Show: Pending</option>
+        </select>
+        <button id="delete-all-btn">Clear All Lists</button>
+      </div>
+
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Task Details</th>
+              <th>Due Date</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="todo-list"></tbody>
+        </table>
+      </div>
+      <div id="empty-message" style="display: none">
+        <p>Belum ada tugas</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
